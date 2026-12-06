@@ -43,22 +43,12 @@ Atualmente, busco minha **primeira oportunidade de estágio** para aplicar na pr
 
 ---
 
-### 📂 Projetos em Destaque
 
-> *Dica: preencha com 2 ou 3 projetos reais do seu GitHub antes de publicar esta seção.*
 
-| Projeto | Descrição | Tecnologias |
-| :--- | :--- | :--- |
-| **[Nome do Projeto 1](https://github.com/SEU-USUARIO/repositorio-1)** | Breve descrição do problema que resolve e do que você implementou. | `Java` `PostgreSQL` |
-| **[Nome do Projeto 2](https://github.com/SEU-USUARIO/repositorio-2)** | Breve descrição da arquitetura, API ou automação criada. | `Python` `MySQL` |
 
----
 
-### 📊 Estatísticas no GitHub
 
-<div align="center">
+
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
+![Top Langs](https:
