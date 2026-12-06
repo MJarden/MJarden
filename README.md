@@ -41,7 +41,6 @@ Atualmente, busco minha **primeira oportunidade de estágio** para aplicar na pr
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
----
 
 
 
@@ -50,5 +49,4 @@ Atualmente, busco minha **primeira oportunidade de estágio** para aplicar na pr
 
 
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https:
+
